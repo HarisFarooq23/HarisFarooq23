@@ -14,7 +14,7 @@
 </p>
 
 
-## The pieces
+## The pieces ( my projects )
 
 <p align="center">
   <a href="https://pasbaan.vercel.app"><img src="assets/piece-pasbaan.svg" width="385" alt="Pasbaan: AI guardian against unfair electricity bills and one-sided contracts. Opens the live app." /></a>
