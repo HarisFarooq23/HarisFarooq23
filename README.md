@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  I study Artificial Intelligence at <b>GIKI</b>, Pakistan, on a 100% merit scholarship.<br/>
+  I study Artificial Intelligence at <b>GIKI</b>, Pakistan.<br/>
   I build AI tools for problems close to home, and the occasional railway.
 </p>
 
@@ -25,10 +25,9 @@
 
 **Also on the line**
 
+- [GIKI Chronicles](https://gikichronicles.com): student stories, a campus gallery and a freshman guide, built with friends ([code](https://github.com/hamxa296/blog))
 - [Team Hammerhead](https://hammerheadpak.com/): the team's first official website
-- [GIKI Chronicles](https://github.com/hamxa296/blog): a campus blogging platform, built with friends
-- [GikiCalendar](https://giki-calendar-version-2.vercel.app): the campus calendar, live on the web
-- [Pakwheels Market Intelligence](https://github.com/HarisFarooq23/Pakwheels-Market-Intelligence): scraping the used-car market and predicting prices
+- [Spendr](https://github.com/HarisFarooq23/Spendr-): an AI-based expense tracker for students, built as a group project
 
 ## Now boarding
 
